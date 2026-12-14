@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Facebook Comment Scraper",
+  "version": "0.1.6",
+  "description": "Scrape and export Facebook comments and replies from the currently open post, reel, or video.",
+  "permissions": [
+    "downloads",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.facebook.com/*",
+    "https://web.facebook.com/*",
+    "https://m.facebook.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.facebook.com/*", "https://web.facebook.com/*", "https://m.facebook.com/*"],
+      "js": ["content-scripts/comment-responses.js"],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.facebook.com/*",
+        "https://web.facebook.com/*",
+        "https://m.facebook.com/*"
+      ],
+      "js": [
+        "content-scripts/facebook-scraper.js"
+      ],
+      "css": [
+        "content-scripts/style.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Facebook Comment Scraper",
+    "default_popup": "popup/popup.html"
+  }
+}

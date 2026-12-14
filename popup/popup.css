@@ -1,0 +1,197 @@
+:root {
+  color-scheme: light;
+  --bg: #f0f2f5;
+  --card: #ffffff;
+  --ink: #050505;
+  --muted: #65676b;
+  --fb-blue: #1877f2;
+  --fb-blue-hover: #166fe5;
+  --fb-blue-subtle: #e7f3ff;
+  --line: #ced0d4;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.popup {
+  width: 360px;
+  padding: 16px;
+}
+
+.hero {
+  padding: 4px 2px 14px;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  color: var(--fb-blue);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.card {
+  margin-bottom: 12px;
+  padding: 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.settings h2 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.field {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.field span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.field input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #f8f9fa;
+  font: inherit;
+}
+
+.field-note {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.button {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+
+.button:last-child {
+  margin-bottom: 0;
+}
+
+.button:hover {
+  background: #f2f2f2;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button-primary {
+  background: var(--fb-blue);
+  color: #ffffff;
+  border-color: var(--fb-blue);
+}
+
+.button-primary:hover {
+  background: var(--fb-blue-hover);
+  border-color: var(--fb-blue-hover);
+}
+
+.button-secondary {
+  background: var(--fb-blue-subtle);
+  color: var(--fb-blue);
+  border-color: transparent;
+}
+
+.button-secondary:hover {
+  background: #dbe7f2;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 12px 0 4px;
+}
+
+.stats > div {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f0f2f5;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.stats-label {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.stats strong {
+  font-size: 16px;
+  color: var(--ink);
+}
+
+.actions {
+  margin-top: 12px;
+}
+
+.toggle {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.toggle input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--fb-blue);
+}

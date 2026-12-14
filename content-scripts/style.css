@@ -1,0 +1,6 @@
+.fbs-highlight {
+  background: rgba(24, 119, 242, 0.12) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 0 0 2px rgba(24, 119, 242, 0.4) !important;
+  transition: background 200ms ease, box-shadow 200ms ease !important;
+}

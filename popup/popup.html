@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Facebook Comment Scraper</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="hero">
+        <p class="eyebrow">Extension</p>
+        <h1>Facebook Comment Scraper</h1>
+        <p class="subtitle" id="page-status">Checking current tab...</p>
+      </header>
+
+      <section class="card">
+        <p class="field-note">
+          Scrapes all currently available comments and replies from the open Facebook post, reel, or video.
+        </p>
+
+        <button id="scrape-button" class="button button-primary">Scrape current post</button>
+
+        <div class="stats">
+          <div>
+            <span class="stats-label">Status</span>
+            <strong id="status-value">Idle</strong>
+          </div>
+          <div>
+            <span class="stats-label">Comments</span>
+            <strong id="count-value">0</strong>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="copy-json" class="button">Copy JSON</button>
+          <button id="copy-csv" class="button">Copy CSV</button>
+          <button id="download-json" class="button">Download JSON</button>
+          <button id="download-csv" class="button">Download CSV UTF-8</button>
+          <button id="download-xlsx" class="button">Download XLSX</button>
+        </div>
+      </section>
+
+      <section class="card settings">
+        <h2>Settings</h2>
+
+        <label class="toggle">
+          <input id="autoload" type="checkbox" />
+          <span>Auto-scrape when opening a Facebook post</span>
+        </label>
+
+        <label class="toggle">
+          <input id="cache" type="checkbox" />
+          <span>Cache results by post</span>
+        </label>
+
+        <label class="toggle">
+          <input id="highlightText" type="checkbox" />
+          <span>Highlight comments after scraping</span>
+        </label>
+
+        <label class="field">
+          <span>Clear cache around this storage limit (MB)</span>
+          <input id="autoClear" type="number" min="25" max="5000" step="25" value="200" />
+        </label>
+
+        <button id="clear-cache" class="button button-secondary">Clear cached results</button>
+      </section>
+    </main>
+
+    <script src="../vendor/xlsx.full.min.js"></script>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

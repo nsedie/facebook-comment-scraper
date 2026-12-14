@@ -1,0 +1,11 @@
+# Local exports, captures and project notes
+/output/
+/memory.md
+*.xlsx
+*.csv
+*.har
+*.har.zip
+*.log
+.env
+.env.*
+node_modules/
