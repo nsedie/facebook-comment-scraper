@@ -4,7 +4,7 @@ Export comments and threaded replies from an open Facebook post, reel, or video.
 
 ## Install in Chrome
 
-1. Select **Code → Download ZIP** on GitHub and extract the archive.
+1. Open the [latest release](https://github.com/nsedie/facebook-comment-scraper/releases/latest). Under **Assets**, download the ZIP whose name starts with `facebook-comment-scraper-v` and extract it to a folder you’ll keep.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Choose **Load unpacked** and select the extracted folder containing `manifest.json`.
 4. Refresh any Facebook tabs that were already open.
